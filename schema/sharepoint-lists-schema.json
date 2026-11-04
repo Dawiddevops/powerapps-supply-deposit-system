@@ -1,0 +1,45 @@
+{
+  "description": "Generic portfolio example of an operational record. This is not a production or tenant schema.",
+  "dataSourceType": "SharePoint list",
+  "entity": "OperationalRecord",
+  "fields": [
+    {
+      "name": "RecordKey",
+      "type": "SingleLineText",
+      "required": true,
+      "indexed": true
+    },
+    {
+      "name": "Sequence",
+      "type": "Number",
+      "required": true,
+      "indexed": true
+    },
+    {
+      "name": "State",
+      "type": "Choice",
+      "required": true,
+      "indexed": true
+    },
+    {
+      "name": "Category",
+      "type": "Choice"
+    },
+    {
+      "name": "Value",
+      "type": "Currency"
+    },
+    {
+      "name": "CreatedAt",
+      "type": "DateTime"
+    },
+    {
+      "name": "CompletedAt",
+      "type": "DateTime"
+    },
+    {
+      "name": "Attachment",
+      "type": "Hyperlink"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860" role="img" aria-labelledby="title desc">
+  <title id="title">Reconstructed operational records interface concept</title>
+  <desc id="desc">Two privacy-safe interface concepts: record search and batch validation, reconstructed from generic portfolio documentation.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" x2="1">
+      <stop offset="0" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#176b87"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#102a43" flood-opacity=".14"/>
+    </filter>
+    <style>
+      .label { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #52606d; letter-spacing: .5px; }
+      .body { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #243b53; }
+      .small { font: 400 13px 'Segoe UI', Arial, sans-serif; fill: #627d98; }
+      .title { font: 700 25px 'Segoe UI', Arial, sans-serif; fill: #102a43; }
+      .white { fill: #fff; font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1440" height="860" fill="#f4f7fa"/>
+  <rect x="34" y="28" width="1372" height="804" rx="22" fill="#fff" filter="url(#shadow)"/>
+  <rect x="34" y="28" width="1372" height="82" rx="22" fill="url(#header)"/>
+  <rect x="34" y="86" width="1372" height="24" fill="url(#header)"/>
+  <text x="74" y="73" class="white" font-size="24" font-weight="700">Operational Records</text>
+  <text x="1114" y="69" class="white" font-size="14" opacity=".8">RECONSTRUCTED PREVIEW</text>
+  <rect x="74" y="140" width="624" height="642" rx="16" fill="#fbfcfe" stroke="#d9e2ec"/>
+  <text x="108" y="187" class="title">Record search</text>
+  <text x="108" y="215" class="small">Delegation-first lookup against the master ledger</text>
+  <text x="108" y="260" class="label">RECORD CATEGORY</text>
+  <rect x="108" y="276" width="258" height="48" rx="8" fill="#fff" stroke="#bcccdc"/>
+  <text x="128" y="306" class="body">Select category</text>
+  <path d="M337 296 l10 10 10 -10" fill="none" stroke="#627d98" stroke-width="2"/>
+  <text x="390" y="260" class="label">STATUS</text>
+  <rect x="390" y="276" width="258" height="48" rx="8" fill="#fff" stroke="#bcccdc"/>
+  <text x="410" y="306" class="body">Select state</text>
+  <path d="M619 296 l10 10 10 -10" fill="none" stroke="#627d98" stroke-width="2"/>
+  <text x="108" y="366" class="label">SEQUENCE RANGE</text>
+  <rect x="108" y="382" width="258" height="48" rx="8" fill="#fff" stroke="#bcccdc"/>
+  <text x="128" y="412" class="small">Start sequence</text>
+  <rect x="390" y="382" width="258" height="48" rx="8" fill="#fff" stroke="#bcccdc"/>
+  <text x="410" y="412" class="small">End sequence</text>
+  <rect x="108" y="458" width="540" height="48" rx="8" fill="#176b87"/>
+  <text x="326" y="489" class="white" font-size="16" font-weight="600">Search records</text>
+  <rect x="108" y="544" width="540" height="1" fill="#d9e2ec"/>
+  <text x="108" y="580" class="label">RESULT GALLERY</text>
+  <rect x="108" y="600" width="540" height="42" rx="8" fill="#e8f5f2"/>
+  <text x="128" y="626" class="body">Record reference</text>
+  <text x="330" y="626" class="small">Lifecycle</text>
+  <text x="510" y="626" class="small">Date</text>
+  <rect x="108" y="650" width="540" height="42" rx="8" fill="#fff" stroke="#d9e2ec"/>
+  <text x="128" y="676" class="small">Example record</text>
+  <text x="330" y="676" class="small">Example state</text>
+  <text x="510" y="676" class="small">Example date</text>
+  <text x="108" y="735" class="small">Illustrative controls only; no production records are shown.</text>
+
+  <rect x="742" y="140" width="624" height="642" rx="16" fill="#fbfcfe" stroke="#d9e2ec"/>
+  <text x="776" y="187" class="title">Batch change review</text>
+  <text x="776" y="215" class="small">Review a range before committing a status change</text>
+  <text x="776" y="260" class="label">ACTION</text>
+  <rect x="776" y="276" width="540" height="48" rx="8" fill="#fff" stroke="#bcccdc"/>
+  <text x="796" y="306" class="body">Update selected record range</text>
+  <path d="M1285 296 l10 10 10 -10" fill="none" stroke="#627d98" stroke-width="2"/>
+  <text x="776" y="366" class="label">RANGE SUMMARY</text>
+  <rect x="776" y="382" width="540" height="106" rx="10" fill="#fff" stroke="#d9e2ec"/>
+  <text x="800" y="416" class="small">Records selected</text>
+  <text x="1236" y="416" class="body" text-anchor="end">Range preview</text>
+  <text x="800" y="452" class="small">Collision check</text>
+  <text x="1236" y="452" class="body" text-anchor="end">Required before commit</text>
+  <rect x="776" y="524" width="540" height="64" rx="10" fill="#fff7e6" stroke="#f0b429"/>
+  <circle cx="808" cy="556" r="12" fill="#f0b429"/>
+  <text x="804" y="562" class="white" font-size="16" font-weight="700">!</text>
+  <text x="834" y="552" class="body" font-weight="600">Validation gate</text>
+  <text x="834" y="574" class="small">Resolve collisions before writing an audit event.</text>
+  <rect x="776" y="624" width="258" height="48" rx="8" fill="#d9e2ec"/>
+  <text x="850" y="655" class="body" font-weight="600">Cancel</text>
+  <rect x="1058" y="624" width="258" height="48" rx="8" fill="#176b87"/>
+  <text x="1114" y="655" class="white" font-size="16" font-weight="600">Validate range</text>
+  <text x="776" y="723" class="small">Reconstructed from the documented batch-operation design.</text>
+</svg>
